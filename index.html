@@ -1,799 +1,416 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vishnu Aishwaryan Subra Mani | Advanced Robotics & Biomechanical Systems</title>
-  <meta name="description" content="Portfolio of Vishnu Aishwaryan Subra Mani - Mechanical and Robotics Engineer specializing in humanoids, lower-limb medical exoskeletons, novel actuators, and dynamic control." />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vishnu Aishwaryan Subra Mani | Robotics Engineer</title>
+<meta content="I design walking and wearable robots. My work includes actuator, linkage synthesis and robotic joint designs for prostheses, exoskeletons and humanoids." name="description"/>
+<link href="style.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
 </head>
 <body>
 
-  <!-- Navigation -->
-  <header class="navbar">
-    <div class="nav-container">
-      <a href="#" class="logo">
-        <span class="pulse-indicator"></span>
-        <span>VISHNU.A.SUBRAMANI</span>
-      </a>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#publications">Publications</a></li>
-          <li><a href="#skills">Competencies</a></li>
-          <li><a href="#projects">Systems Portfolio</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+<header class="navbar">
+<div class="nav-container">
+<a class="logo" href="#">
+<span class="pulse-indicator"></span>
+<span>VISHNU.A.SUBRAMANI</span>
+</a>
+<nav>
+<ul class="nav-links"><li><a href="#projects">Projects</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#publications">Publications</a></li>
+<li><a href="#skills">Competencies</a></li>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container hero-content">
-      <div class="hero-status">
-        <span class="status-tag">IHMC Robotics Research • MS Robotics Engineering</span>
-      </div>
-      <h1>Engineering High-Performance Biomechanical Systems &amp; Walking Robots</h1>
-      <p class="hero-subtext">
-        Bridging natural biological movement with high-torque mechanical hardware. Specialized in dynamic humanoid robotics, lower-limb assistive/rehabilitation exoskeletons, high-power-density actuators, and closed-loop control.
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">Browse Systems &amp; Case Studies</a>
-        <a href="#publications" class="btn btn-secondary">Publications &amp; Research</a>
-      </div>
-    </div>
-  </section>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
 
-  <!-- About Section -->
-  <section id="about" class="section">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-quote-box">
-          <div class="quote-symbol">“</div>
-          <blockquote>
+<section class="hero">
+<div class="intro container"><div class="container hero-content">
+<div class="hero-status">
+<span class="status-tag">Robotics Engineer</span>
+</div>
+<h1>Vishnu Aishwaryan<br/>Subra Mani<span>.</span></h1>
+<p class="hero-subtext">I design walking and wearable robots. My work includes actuator, linkage synthesis and robotic joint designs for prostheses, exoskeletons and humanoids.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#projects">Browse Projects</a>
+<a class="btn btn-secondary" href="#publications">Publication &amp; Research</a>
+</div>
+</div><img alt="Vishnu Aishwaryan Subra Mani beside an IHMC humanoid robot" class="portrait" src="images/0-0.webp"/></div>
+</section><section class="section bg-elevated" id="projects">
+<div class="container">
+<h2 class="section-title">Projects</h2>
+<p class="section-subtitle">Newest to oldest</p>
+<div class="projects-grid"><article class="project-card" onclick="openModal('modal-nadia')">
+<div class="plate"><img alt="IHMC Humanoid NADIA" class="cover" loading="lazy" src="images/3-0.webp"/><span>01</span></div>
+<h3>IHMC Humanoid NADIA</h3><p>IHMC is developing a next-generation humanoid robot named NADIA. The robot is designed to perform autonomous and semi-autonomous tasks in urban environments where stairs, ladders and debris are present. Walking, squatting, lifting and manipulation require a human-like range of motion and joint torque.</p>
+<button aria-controls="modal-nadia" aria-haspopup="dialog" aria-label="Inspect technical details for IHMC Humanoid NADIA" class="inspect-btn">Inspect technical details <span>↗</span></button></article><article class="project-card" onclick="openModal('modal-eva')">
+<div class="plate"><img alt="IHMC Exo EVA" class="cover" loading="lazy" src="images/4-0.webp"/><span>02</span></div>
+<h3>IHMC Exo EVA</h3><p>IHMC is developing an augmentative exoskeleton named EVA to offload backpack weight for Department of Energy workers. As part of the team, I explored hip joint designs that allow a natural range of motion while providing assistance in the sagittal plane. We built a test platform to evaluate motion and torque transfer.</p>
+<button aria-controls="modal-eva" aria-haspopup="dialog" aria-label="Inspect technical details for IHMC Exo EVA" class="inspect-btn">Inspect technical details <span>↗</span></button></article><article class="project-card" onclick="openModal('modal-quix')">
+<div class="plate"><img alt="IHMC Internship Exo QUIX" class="cover" loading="lazy" src="images/5-0.webp"/><span>03</span></div>
+<h3>IHMC Internship Exo QUIX</h3><p>IHMC developed QUIX to assist people with spinal cord injuries. I helped develop and test the device for the 2020 Cybathlon and the Toyota Mobility Foundation’s Mobility Unlimited Challenge, where our team placed in the top four worldwide. Eight actuators assist walking in the frontal and sagittal planes.</p>
+<button aria-controls="modal-quix" aria-haspopup="dialog" aria-label="Inspect technical details for IHMC Internship Exo QUIX" class="inspect-btn">Inspect technical details <span>↗</span></button></article><article class="project-card" onclick="openModal('modal-larre')">
+<div class="plate"><img alt="MS Thesis Exo LARRE" class="cover" loading="lazy" src="images/6-1.webp"/><span>04</span></div>
+<h3>MS Thesis Exo LARRE</h3><p>For my master’s thesis, I designed, manufactured and tested a quasi-passive knee joint for an assistive exoskeleton. I compared existing mechanisms by weight, cost, power and holding torque, then selected a wrap spring clutch/brake for the design.</p>
+<button aria-controls="modal-larre" aria-haspopup="dialog" aria-label="Inspect technical details for MS Thesis Exo LARRE" class="inspect-btn">Inspect technical details <span>↗</span></button></article><article class="project-card" onclick="openModal('modal-gait')">
+<div class="plate"><img alt="MS Robot Dynamics Class GAIT TRIALS" class="cover" loading="lazy" src="images/7-1.webp"/><span>05</span></div>
+<h3>MS Robot Dynamics Class GAIT TRIALS</h3><p>The goal of our Robot Dynamics project was to simulate a dynamic model of human walking using motion capture and inertial measurement units (IMUs). I designed and fabricated the IMU brackets and processed the collected data.</p>
+<button aria-controls="modal-gait" aria-haspopup="dialog" aria-label="Inspect technical details for MS Robot Dynamics Class GAIT TRIALS" class="inspect-btn">Inspect technical details <span>↗</span></button></article><article class="project-card" onclick="openModal('modal-gear')">
+<div class="plate"><img alt="BS Final Project LANDING GEAR" class="cover" loading="lazy" src="images/8-1.webp"/><span>06</span></div>
+<h3>BS Final Project LANDING GEAR</h3><p>The objective of my senior design project was to develop a mathematical model of a variable damping system for the nose landing gear of an unmanned aerial vehicle (UAV).</p>
+<button aria-controls="modal-gear" aria-haspopup="dialog" aria-label="Inspect technical details for BS Final Project LANDING GEAR" class="inspect-btn">Inspect technical details <span>↗</span></button></article><article class="project-card" onclick="openModal('modal-exosuit')">
+<div class="plate"><img alt="Hobby ANKLE/HIP EXOSUIT" class="cover" loading="lazy" src="images/9-1.webp"/><span>07</span></div>
+<h3>Hobby ANKLE/HIP EXOSUIT</h3><p>Exoskeletons and exosuits are becoming more common, yet building a device that assists even one joint on one side of the body can be expensive. I explored how much assistance I could provide with a simple cable drive and minimal sensing.</p>
+<button aria-controls="modal-exosuit" aria-haspopup="dialog" aria-label="Inspect technical details for Hobby ANKLE/HIP EXOSUIT" class="inspect-btn">Inspect technical details <span>↗</span></button></article><article class="project-card" onclick="openModal('modal-pid')">
+<div class="plate"><img alt="Personal Education PID CONTROL" class="cover" loading="lazy" src="images/10-2.webp"/><span>08</span></div>
+<h3>Personal Education PID CONTROL</h3><p>I built my own system to learn the basics of control. I started by tuning PID parameters for position control, with velocity control, force control and a wheelie maneuver as future experiments.</p>
+<button aria-controls="modal-pid" aria-haspopup="dialog" aria-label="Inspect technical details for Personal Education PID CONTROL" class="inspect-btn">Inspect technical details <span>↗</span></button></article><article class="project-card" onclick="openModal('modal-balance')">
+<div class="plate"><img alt="Personal Education SELF BALANCING ROBOT" class="cover" loading="lazy" src="images/11-0.jpg"/><span>09</span></div>
+<h3>Personal Education SELF BALANCING ROBOT</h3><p>I built a self-balancing robot to learn the basics of control. I used IMU measurements to tune the PID parameters for position control.</p>
+<button aria-controls="modal-balance" aria-haspopup="dialog" aria-label="Inspect technical details for Personal Education SELF BALANCING ROBOT" class="inspect-btn">Inspect technical details <span>↗</span></button></article><article class="project-card" onclick="openModal('modal-vca')">
+<div class="plate"><img alt="Concept Testing VOICE COIL ACTUATOR" class="cover" loading="lazy" src="images/12-0.webp"/><span>10</span></div>
+<h3>Concept Testing VOICE COIL ACTUATOR</h3><p>Many robots use rotary actuators and transmissions to drive their joints. The transmission adds mass. I wanted to find out whether a solenoid with two poles and two windings could work as a direct linear actuator.</p>
+<button aria-controls="modal-vca" aria-haspopup="dialog" aria-label="Inspect technical details for Concept Testing VOICE COIL ACTUATOR" class="inspect-btn">Inspect technical details <span>↗</span></button></article><article class="project-card" onclick="openModal('modal-motor')">
+<div class="plate"><img alt="Concept Testing DUAL STATOR ROTOR MOTOR" class="cover" loading="lazy" src="images/13-0.webp"/><span>11</span></div>
+<h3>Concept Testing DUAL STATOR ROTOR MOTOR</h3><p>Robots need actuators with lower inertia and higher torque to make them lighter and capable of intricate tasks. I explored how a different motor geometry might reduce the need for a high-ratio gearbox.</p>
+<button aria-controls="modal-motor" aria-haspopup="dialog" aria-label="Inspect technical details for Concept Testing DUAL STATOR ROTOR MOTOR" class="inspect-btn">Inspect technical details <span>↗</span></button></article><article class="project-card" onclick="openModal('modal-jump')">
+<div class="plate"><img alt="Concept Testing WEARABLE DEVICE" class="cover" loading="lazy" src="images/14-0.webp"/><span>12</span></div>
+<h3>Concept Testing WEARABLE DEVICE</h3><p>The goal of this project was to explore whether a cold gas propulsion system could augment a human jump. The work began as a project for my Biomechanics and Robotics course.</p>
+<button aria-controls="modal-jump" aria-haspopup="dialog" aria-label="Inspect technical details for Concept Testing WEARABLE DEVICE" class="inspect-btn">Inspect technical details <span>↗</span></button></article></div>
+</div>
+</section>
+
+<section class="section" id="about">
+<div class="container">
+<div class="about-grid">
+<div class="about-quote-box">
+<div class="quote-symbol">“</div>
+<blockquote>
             Never let go of the child in you who is curious, motivated and determined to succeed no matter how many times you fail.
           </blockquote>
-          <p class="quote-sub">— Personal Engineering Philosophy</p>
-        </div>
-        <div class="about-text-content">
-          <h2 class="section-title">Design Philosophy &amp; Background</h2>
-          <p>
-            My fascination with biological locomotion originated as a child watching my mother prepare lecture notes and medical illustrations for her clinical teaching at a medical school. Observing how intricate anatomical systems coordinate to generate fluid human motion shaped my perspective on physical mechanics.
-          </p>
-          <p>
-            That curiosity converged with mechanical design when I took apart my first bicycle, discovering the back-pedal coaster brake mechanism. It was my first realization that a mechanical system's behavior is fundamentally dictated by its designer's architecture.
-          </p>
-          <p>
-            To unite these two domains, I traveled abroad to pursue robotics engineering, working directly on cutting-edge walking systems: <strong>rehabilitation exoskeletons for spinal cord injury mobility</strong>, <strong>augmentative exosuits for elderly assistance</strong>, and <strong>high-mobility humanoids</strong> at IHMC.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
+<p class="quote-sub">— Personal Engineering Philosophy</p>
+</div>
+<div class="about-text-content">
+<h2 class="section-title">Design Philosophy &amp; Background</h2>
+<p>After school, my mother would sit beside me while I did my homework. She taught at a medical school and used that time to draw anatomy diagrams for her students. Looking back, I think that was when I started wondering how so many parts of the body work together to make walking feel effortless.</p>
+<p>My first bicycle gave me a different puzzle. I could brake just by pedaling backward. I wanted to know how the same pedals could make the bike move and bring it to a stop.</p>
+<p>Those two questions brought me abroad to study robotics. Since then, I’ve worked on rehabilitation exoskeletons for people with spinal cord injuries, assistive exosuits and humanoid robots. I’m still curious about how a mechanism can make movement feel natural.</p>
+</div>
+</div>
+</div>
+</section>
 
-  <!-- Peer-Reviewed Publications -->
-  <section id="publications" class="section bg-elevated">
-    <div class="container">
-      <h2 class="section-title">Peer-Reviewed Publications</h2>
-      <p class="section-subtitle">Published contributions in robotic mobility and compliant mechanisms</p>
-      
-      <div class="publications-list">
-        <div class="pub-card">
-          <span class="pub-tag">Journal Paper • JNER 2021</span>
-          <h3>Team IHMC at the 2020 Cybathlon: a user-centered approach towards personal mobility devices</h3>
-          <p class="pub-authors">Peterson, Daniel, Subra Mani, Arnold, Craig, Gines, Gonzalez, Howarth, Bellman, Neuhaus &amp; Griffin</p>
-          <p class="pub-journal"><em>Journal of NeuroEngineering and Rehabilitation (JNER)</em></p>
-        </div>
-        
-        <div class="pub-card">
-          <span class="pub-tag">Conference Paper • ASME IDETC-CIE 2020</span>
-          <h3>Design, Development and Characterization of a Wrap Spring Clutch/Brake Mechanism as a Knee Joint for an Assistive Exoskeleton</h3>
-          <p class="pub-authors">Vishnu Aishwaryan Subra Mani, Nathaniel Goldfarb, Gregory S. Fischer</p>
-          <p class="pub-journal"><em>ASME International Design Engineering Technical Conferences &amp; CIE — CAPPD Technical Committee</em></p>
-        </div>
+<section class="section bg-elevated" id="publications">
+<div class="container">
+<h2 class="section-title">Publication &amp; Research</h2>
+<div class="publications-list"><div class="pub-card">
+<span class="pub-tag">Journal article · IEEE T-MRB 2026</span>
+<a class="paper" href="https://ieeexplore.ieee.org/abstract/document/11612950/" rel="noopener" target="_blank"><h3>A Semi-Active Ankle Prosthesis with Automatic Transitions Between Passive and Active Modes</h3></a>
+<p class="pub-authors">Vishnu Aishwaryan Subra Mani, Connelly Ray Buchanan, Lukas Gabert &amp; Tommaso Lenzi</p>
+<p class="pub-journal"><em>IEEE Transactions on Medical Robotics and Bionics</em>, 8(3), 1336–1348, August 2026</p>
+<a class="read" href="https://ieeexplore.ieee.org/abstract/document/11612950/" rel="noopener" target="_blank">Open IEEE paper ↗</a>
+<a class="read" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13733658/" rel="noopener" target="_blank">Read full article ↗</a></div>
+<div class="pub-card">
+<span class="pub-tag">Journal article · JNER 2022</span>
+<a class="paper" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9513976/" rel="noopener" target="_blank"><h3>Team IHMC at the 2020 Cybathlon: a user-centered approach towards personal mobility exoskeletons</h3></a>
+<p class="pub-authors">Peterson, Daniel, Subra Mani, Arnold, Craig, Gines, Gonzalez, Howell, Shrewsbury, Bellman, Neuhaus &amp; Griffin</p>
+<p class="pub-journal"><em>Journal of NeuroEngineering and Rehabilitation (JNER)</em></p>
+<a class="read" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9513976/" rel="noopener" target="_blank">Read full article ↗</a></div>
+<div class="pub-card">
+<span class="pub-tag">Conference Paper • ASME IDETC-CIE 2020</span>
+<a class="paper" href="https://doi.org/10.1115/DETC2020-22444" rel="noopener" target="_blank"><h3>Design, Development and Characterization of a Wrap Spring Clutch/Brake Mechanism as a Knee Joint for an Assistive Exoskeleton</h3></a>
+<p class="pub-authors">Vishnu Aishwaryan Subra Mani, Nathaniel Goldfarb, Gregory S. Fischer</p>
+<p class="pub-journal"><em>ASME International Design Engineering Technical Conferences &amp; CIE — CAPPD Technical Committee</em></p>
+<a class="read" href="https://doi.org/10.1115/DETC2020-22444" rel="noopener" target="_blank">Open ASME paper ↗</a><a class="read" href="https://www.youtube.com/watch?v=iipVoDskM6E" rel="noopener" target="_blank">Watch conference talk ↗</a></div>
+<div class="pub-card">
+<span class="pub-tag">Master's Thesis • WPI 2020</span>
+<a class="paper" href="https://digital.wpi.edu/concern/etds/m900nw988?locale=en" rel="noopener" target="_blank"><h3>Design, Development and Characterization of a Wrap Spring Clutch/Brake Mechanism as a Knee Joint for a Hybrid Exoskeleton</h3></a>
+<p class="pub-authors">Vishnu Aishwaryan Subra Mani (Advisor: Prof. Gregory S. Fischer)</p>
+<p class="pub-journal"><em>Worcester Polytechnic Institute (WPI) Robotics Engineering Department</em></p>
+<a class="read" href="https://digital.wpi.edu/concern/etds/m900nw988?locale=en" rel="noopener" target="_blank">WPI thesis record ↗</a><a class="read" href="https://digital.wpi.edu/downloads/g732dc43p" rel="noopener" target="_blank">Read thesis PDF ↗</a></div>
+</div>
+</div>
+</section>
 
-        <div class="pub-card">
-          <span class="pub-tag">Master's Thesis • WPI 2020</span>
-          <h3>Design, Development and Characterization of a Wrap Spring Clutch/Brake Mechanism as a Knee Joint for an Assistive Exoskeleton</h3>
-          <p class="pub-authors">Vishnu Aishwaryan Subra Mani (Advisor: Prof. Gregory S. Fischer)</p>
-          <p class="pub-journal"><em>Worcester Polytechnic Institute (WPI) Robotics Engineering Department</em></p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="section" id="skills">
+<div class="container">
+<h2 class="section-title">Technical Competencies &amp; Lab Skills</h2>
+<p class="section-subtitle">Hands-on expertise across hardware design, machining, simulation, and embedded control</p>
+<div class="skills-grid">
+<div class="skill-box">
+<div class="skill-icon">01</div>
+<h3>Mechanical &amp; Hardware Engineering</h3>
+<ul>
+<li>Compliant System Design for Manufacturing</li>
+<li>Linkage Kinematics Optimization &amp; Swept Volume Minimization</li>
+<li>Hydraulic Actuator Assembly, Dynamic Sealing &amp; Ultrasonic Cleaning</li>
+<li>Carbon Fiber Wet Layup &amp; Autoclave Part Molding (3-6-3 patterns)</li>
+<li>GD&amp;T Drafting, Engineering Tolerancing &amp; Wire Molding</li>
+</ul>
+</div>
+<div class="skill-box">
+<div class="skill-icon">02</div>
+<h3>Testing &amp; Hardware Validation</h3>
+<ul>
+<li>High-Pressure Hydrostatic Proofing (100 to 3000 PSI)</li>
+<li>Ground Reaction Force &amp; Center of Pressure (COP) Estimation</li>
+<li>6-Axis Force/Torque &amp; Instrumented Strain Gauge Integration</li>
+<li>Dynamic Actuator Load Bench Testing &amp; Bearing Friction Characterization</li>
+<li>Vicon Motion Capture &amp; Multi-Segment IMU Sensor Fusion</li>
+</ul>
+</div>
+<div class="skill-box">
+<div class="skill-icon">03</div>
+<h3>CAD, CAE &amp; Computation</h3>
+<ul>
+<li><strong>CAD/CAM:</strong> SolidWorks, Onshape (Kinematic Skeletons), ESPRIT CAM</li>
+<li><strong>CAE/FEA:</strong> Abaqus (Impact Dynamics), SolidWorks FEA (Fatigue/Stress)</li>
+<li><strong>CFD:</strong> SolidWorks Flow Simulation (Compressible Nozzles, Aerothermal)</li>
+<li><strong>Coding &amp; Math:</strong> Python (Kinematic Models), MATLAB/Simulink, C/C++</li>
+<li><strong>Control:</strong> State Estimation, Real-Time PID Tuning, Motor Drive Debugging</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  <!-- Technical Competencies -->
-  <section id="skills" class="section">
-    <div class="container">
-      <h2 class="section-title">Technical Competencies &amp; Lab Skills</h2>
-      <p class="section-subtitle">Hands-on expertise across hardware design, machining, simulation, and embedded control</p>
-      
-      <div class="skills-grid">
-        <div class="skill-box">
-          <div class="skill-icon">&#9881;</div>
-          <h3>Mechanical &amp; Hardware Engineering</h3>
-          <ul>
-            <li>Compliant System Design for Manufacturing</li>
-            <li>Linkage Kinematics Optimization &amp; Swept Volume Minimization</li>
-            <li>Hydraulic Actuator Assembly, Dynamic Sealing &amp; Ultrasonic Cleaning</li>
-            <li>Carbon Fiber Wet Layup &amp; Autoclave Part Molding (3-6-3 patterns)</li>
-            <li>GD&amp;T Drafting, Engineering Tolerancing &amp; Wire Molding</li>
-          </ul>
-        </div>
 
-        <div class="skill-box">
-          <div class="skill-icon">&#128302;</div>
-          <h3>Testing &amp; Hardware Validation</h3>
-          <ul>
-            <li>High-Pressure Hydrostatic Proofing (100 to 3000 PSI)</li>
-            <li>Ground Reaction Force &amp; Center of Pressure (COP) Estimation</li>
-            <li>6-Axis Force/Torque &amp; Instrumented Strain Gauge Integration</li>
-            <li>Dynamic Actuator Load Bench Testing &amp; Bearing Friction Characterization</li>
-            <li>Vicon Motion Capture &amp; Multi-Segment IMU Sensor Fusion</li>
-          </ul>
-        </div>
 
-        <div class="skill-box">
-          <div class="skill-icon">&#128187;</div>
-          <h3>CAD, CAE &amp; Computation</h3>
-          <ul>
-            <li><strong>CAD/CAM:</strong> SolidWorks, Onshape (Kinematic Skeletons), ESPRIT CAM</li>
-            <li><strong>CAE/FEA:</strong> Abaqus (Impact Dynamics), SolidWorks FEA (Fatigue/Stress)</li>
-            <li><strong>CFD:</strong> SolidWorks Flow Simulation (Compressible Nozzles, Aerothermal)</li>
-            <li><strong>Coding &amp; Math:</strong> Python (Kinematic Models), MATLAB/Simulink, C/C++</li>
-            <li><strong>Control:</strong> State Estimation, Real-Time PID Tuning, Motor Drive Debugging</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Projects Grid -->
-  <section id="projects" class="section bg-elevated">
-    <div class="container">
-      <h2 class="section-title">Engineering Systems &amp; Projects</h2>
-      <p class="section-subtitle">Click on any project card to inspect complete design equations, testing procedures, and technical specifications</p>
-
-      <div class="projects-grid">
-
-        <!-- 1. IHMC Humanoid NADIA -->
-        <div class="project-card" onclick="openModal('modal-nadia')">
-          <div class="card-top">
-            <span class="badge humanoid">Humanoid Robotics</span>
-            <span class="project-org">IHMC</span>
-          </div>
-          <h3>IHMC Humanoid NADIA</h3>
-          <p>Next-generation agile humanoid engineered for semi-autonomous navigation in degraded urban structures, stairs, and debris fields.</p>
-          <div class="tag-row">
-            <span>Hybrid Hydraulic/Electric</span>
-            <span>Carbon Fiber</span>
-            <span>3-DOF Torso</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-        <!-- 2. IHMC QUIX Exoskeleton -->
-        <div class="project-card" onclick="openModal('modal-quix')">
-          <div class="card-top">
-            <span class="badge exo">Medical Exoskeleton</span>
-            <span class="project-org">IHMC / Cybathlon</span>
-          </div>
-          <h3>IHMC Team QUIX (Mobility Challenge)</h3>
-          <p>8-actuator lower-limb exoskeleton enabling individuals with spinal cord injury to walk, climb stairs, and navigate obstacles.</p>
-          <div class="tag-row">
-            <span>16-Sensor COP Sole</span>
-            <span>Active Cooling</span>
-            <span>Modular Actuation</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-        <!-- 3. MS Thesis: Wrap Spring Knee Joint (LARRE) -->
-        <div class="project-card" onclick="openModal('modal-larre')">
-          <div class="card-top">
-            <span class="badge thesis">MS Thesis • WPI</span>
-            <span class="project-org">ASME CIE 2020</span>
-          </div>
-          <h3>Wrap Spring Clutch Knee Joint</h3>
-          <p>Quasi-passive assistive exoskeleton knee mechanism utilizing a high-torque wrap-spring clutch/brake architecture with minimal electrical power.</p>
-          <div class="tag-row">
-            <span>Wrap Spring Arbor</span>
-            <span>Precision CNC</span>
-            <span>Bench Dynamometer</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-        <!-- 4. IHMC EVA Exoskeleton -->
-        <div class="project-card" onclick="openModal('modal-eva')">
-          <div class="card-top">
-            <span class="badge exo">Rehabilitation</span>
-            <span class="project-org">IHMC</span>
-          </div>
-          <h3>IHMC Exoskeleton EVA</h3>
-          <p>Lower-limb powered exoskeleton platform engineered for pilot mobility trials, gait trajectory mapping, and human-in-the-loop control.</p>
-          <div class="tag-row">
-            <span>Human-Machine Interface</span>
-            <span>Gait Support</span>
-            <span>Torque Delivery</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-        <!-- 5. Augmented Jump Jet Wearable -->
-        <div class="project-card" onclick="openModal('modal-jump')">
-          <div class="card-top">
-            <span class="badge prop">Propulsion &amp; Bio</span>
-            <span class="project-org">Self-Funded R&amp;D</span>
-          </div>
-          <h3>Cold Gas Propulsion Human Jump Augmenter</h3>
-          <p>Biomechanical jump augmentation utilizing an Abaqus spring-mass drop simulation and a convergent-divergent supersonic gas nozzle.</p>
-          <div class="tag-row">
-            <span>Abaqus Drop FEA</span>
-            <span>De Laval Nozzle</span>
-            <span>CFD Simulation</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-        <!-- 6. Variable Damping Landing Gear -->
-        <div class="project-card" onclick="openModal('modal-gear')">
-          <div class="card-top">
-            <span class="badge aero">Aerospace Design</span>
-            <span class="project-org">BS Capstone</span>
-          </div>
-          <h3>Variable Damping Nose Landing Gear</h3>
-          <p>Oleo-pneumatic shock strut featuring a tapered metering pin to achieve critical damping and reduced settling times for UAV landings.</p>
-          <div class="tag-row">
-            <span>Variable Orifice</span>
-            <span>MATLAB Dynamic Model</span>
-            <span>Abaqus Validation</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-        <!-- 7. Dual Stator Dual Rotor Actuator -->
-        <div class="project-card" onclick="openModal('modal-motor')">
-          <div class="card-top">
-            <span class="badge motor">Motor Design</span>
-            <span class="project-org">Concept Testing</span>
-          </div>
-          <h3>Dual Stator Dual Rotor Motor</h3>
-          <p>Novel motor topology designed to deliver ultra-high torque density for quasi-direct drive robotic actuators without heavy reduction gearboxes.</p>
-          <div class="tag-row">
-            <span>Quasi-Direct Drive</span>
-            <span>Inrunner / Outrunner</span>
-            <span>Open-Loop Torque</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-        <!-- 8. Voice Coil Two-Pole Actuator -->
-        <div class="project-card" onclick="openModal('modal-vca')">
-          <div class="card-top">
-            <span class="badge actuator">Actuation</span>
-            <span class="project-org">Concept Testing</span>
-          </div>
-          <h3>Dual-Pole Solenoid &amp; Voice Coil Actuator</h3>
-          <p>Experimental direct linear drive evaluating dual-pole windings for minimal thermal dissipation and position-controlled spring-like compliance.</p>
-          <div class="tag-row">
-            <span>L298N Drive</span>
-            <span>Thermal Efficiency</span>
-            <span>Virtual Spring</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-        <!-- 9. Ankle/Hip Assistive Exosuit -->
-        <div class="project-card" onclick="openModal('modal-exosuit')">
-          <div class="card-top">
-            <span class="badge soft">Wearable Systems</span>
-            <span class="project-org">Independent R&amp;D</span>
-          </div>
-          <h3>Ankle &amp; Hip Compliant Exosuit</h3>
-          <p>Unilateral assistive exosuit delivering ~70N of assistive force during midstance using heel contact switches and high-stiffness brushless motors.</p>
-          <div class="tag-row">
-            <span>MJBots Motor</span>
-            <span>Midstance Assist</span>
-            <span>Variable Stiffness</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-        <!-- 10. Motion Capture Human Gait Trials -->
-        <div class="project-card" onclick="openModal('modal-gait')">
-          <div class="card-top">
-            <span class="badge biomech">Gait Dynamics</span>
-            <span class="project-org">Graduate Lab</span>
-          </div>
-          <h3>Dynamic Gait Simulation &amp; Biomechanical Trials</h3>
-          <p>Experimental motion tracking and biomechanical dynamic walking simulation using 7 distributed IMUs and 20 Vicon optical reflective markers.</p>
-          <div class="tag-row">
-            <span>Vicon Nexus</span>
-            <span>IMU Brackets</span>
-            <span>Python Dynamics</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-        <!-- 11. Self-Balancing Robot & PID Tuning -->
-        <div class="project-card" onclick="openModal('modal-balance')">
-          <div class="card-top">
-            <span class="badge control">Controls</span>
-            <span class="project-org">Control Labs</span>
-          </div>
-          <h3>Two-Wheeled Inverted Pendulum Robot</h3>
-          <p>Hardware platform for state estimation, IMU complementary filtering, and empirical/analytical PID parameter tuning under external disturbances.</p>
-          <div class="tag-row">
-            <span>IMU Sensor Fusion</span>
-            <span>PID Stabilization</span>
-            <span>State Feedback</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-        <!-- 12. PID Velocity & Force Control -->
-        <div class="project-card" onclick="openModal('modal-pid')">
-          <div class="card-top">
-            <span class="badge control">Controls</span>
-            <span class="project-org">Control Labs</span>
-          </div>
-          <h3>PID Closed-Loop Velocity &amp; Wheelie Control</h3>
-          <p>Dynamic motor feedback controller configured for precision velocity tracking and intentional equilibrium wheelie states under step responses.</p>
-          <div class="tag-row">
-            <span>Velocity Loops</span>
-            <span>Transient Response</span>
-            <span>Encoder Feedback</span>
-          </div>
-          <button class="inspect-btn">Inspect Technical Details &rarr;</button>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT & FOOTER -->
-  <footer id="contact" class="footer">
-    <div class="container footer-inner">
-      <h2>Let's Discuss Advanced Robotic Hardware</h2>
-      <p class="footer-desc">
+<footer class="footer" id="contact">
+<div class="container footer-inner">
+<h2>Get in touch</h2>
+<p class="footer-desc">
         Actively open to opportunities in humanoid mechanical design, exoskeleton engineering, actuation systems, and dynamic hardware testing.
       </p>
-      <div class="contact-links">
-        <a href="mailto:vishnuaishwaryans@gmail.com" class="btn btn-primary">vishnuaishwaryans@gmail.com</a>
-        <a href="tel:6177554974" class="btn btn-secondary">(617) 755-4974</a>
-        <a href="https://www.linkedin.com/in/vishnu-aishwaryan" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn Profile</a>
-      </div>
-      <p class="copyright">
-        &copy; 2026 Vishnu Aishwaryan Subra Mani. Clean static site hosted directly on GitHub Pages.
-      </p>
-    </div>
-  </footer>
+<div class="contact-links">
+<a class="btn btn-primary" href="mailto:vishnuaishwaryans@gmail.com">vishnuaishwaryans@gmail.com</a>
+<a class="btn btn-secondary" href="tel:6177554974">(617) 755-4974</a>
+<a class="btn btn-outline" href="https://www.linkedin.com/in/vishnu-aishwaryan-subra-mani-856a21143" rel="noopener" target="_blank">LinkedIn Profile</a>
+</div>
+<p class="copyright">© 2026 Vishnu Aishwaryan Subra Mani</p>
+</div>
+</footer>
 
-  <!-- ==================== INTERACTIVE DETAIL MODALS ==================== -->
 
-  <!-- MODAL 1: NADIA -->
-  <div id="modal-nadia" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-nadia')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-nadia')">&times;</button>
-      <div class="modal-header">
-        <span class="badge humanoid">Humanoid Robotics</span>
-        <h2>IHMC Humanoid Robot: NADIA</h2>
-        <p class="modal-lead">High-Mobility Hybrid Humanoid for Urban Disaster &amp; Confined Operations</p>
-      </div>
-      <div class="modal-body">
-        <div class="video-container">
-          <iframe src="https://www.youtube-nocookie.com/embed/_mQJw8VhZ7w" title="Nadia Demonstration" allowfullscreen></iframe>
-        </div>
-        <div class="detail-section">
-          <h3>System Overview</h3>
-          <p>
-            IHMC developed Nadia as a next-generation humanoid robot designed for autonomous and semi-autonomous behaviors in urban environments and complex indoor structures where stairs, ladders, and uneven debris are present. Nadia requires human-equivalent range of motion (ROM) and torque characteristics to perform high-load behaviors such as walking, squatting, dynamic ladder ascension, and two-handed manipulation.
-          </p>
-        </div>
-        <div class="detail-section">
-          <h3>Distal Mass Reduction &amp; Instrumented Carbon Fiber Feet</h3>
-          <p>
-            Locomotive agility in bipeds is heavily governed by distal mass (approximated by the Linear Inverted Pendulum model). To maximize stride frequency and minimize leg inertia, I led the effort to offload weight from the lower extremities.
-          </p>
-          <ul>
-            <li><strong>Center of Pressure (COP) Estimation:</strong> Replaced heavy, expensive commercial 6-axis Force/Torque sensors at the feet with custom carbon-fiber foot plates instrumented with calibrated strain gauges.</li>
-            <li><strong>Atlas Benchmark Characterization:</strong> Characterized the structural stiffness of the DARPA Robotics Challenge DRC Atlas robot feet to balance structural resilience with elastic shock absorption.</li>
-          </ul>
-        </div>
-        <div class="detail-section">
-          <h3>3-DOF Compact Torso Joint Architecture</h3>
-          <p>
-            Most humanoid torsos possess minimal degrees of freedom, preventing them from leaning down to lift objects or recovering after falls. I engineered a lightweight 3-DOF torso providing Pitch, Roll, and Yaw while minimizing swept volume to house the onboard Hydraulic Power Unit (HPU), computer stack, and batteries.
-          </p>
-          <ul>
-            <li><strong>Zero-Backlash Push-Push Actuation:</strong> Designed a push-push dual hydraulic cylinder kinematic setup across the pitch and roll axes. Constant dual-side pressure completely eliminates joint backlash across the entire ROM and provides symmetrical torque output.</li>
-            <li><strong>Kinematic Optimization:</strong> Formulated an optimization routine to minimize swept cylinder volume, resulting in precise mounting pivots and crank arm dimensions transferred directly into CAD.</li>
-            <li><strong>FEA &amp; Moment Load Testing:</strong> Evaluated cycloidal and planetary yaw drives under severe moment loading conditions (up to 300 Nm) to ensure structural factor-of-safety margins.</li>
-          </ul>
-        </div>
-        <div class="detail-section">
-          <h3>Custom Hydraulic Actuator Assembly &amp; 3000 PSI Hydrostatic Testing</h3>
-          <ul>
-            <li><strong>Contamination Control:</strong> Cleaned custom cylinder parts, manifolds, and rod seal pucks using ultrasonic cleaning baths and continuous low-pressure flushing to protect delicate servo-valve micro-orifices.</li>
-            <li><strong>Dynamic Sealing:</strong> Integrated high-durability static and dynamic hydraulic seals on plunger rods.</li>
-            <li><strong>Pressure Step Verification:</strong> Conducted stepped hydrostatic pressure testing from 100 PSI up to 3,000 PSI to verify structural integrity and zero external leakage, followed by cyclic stroke friction mapping.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+<div aria-labelledby="modal-nadia-title" aria-modal="true" class="modal-overlay" id="modal-nadia" onclick="closeModalOnBackdrop(event, 'modal-nadia')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-nadia')">×</button>
+<div class="modal-header">
 
-  <!-- MODAL 2: QUIX -->
-  <div id="modal-quix" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-quix')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-quix')">&times;</button>
-      <div class="modal-header">
-        <span class="badge exo">Medical Exoskeleton</span>
-        <h2>IHMC Team QUIX: Powered Mobility Exoskeleton</h2>
-        <p class="modal-lead">Cybathlon 2020 &amp; Toyota Mobility Unlimited Challenge Finalist Platform</p>
-      </div>
-      <div class="modal-body">
-        <div class="video-container">
-          <iframe src="https://www.youtube-nocookie.com/embed/vB395g3WYrs" title="IHMC Team Quix Mobility Challenge" allowfullscreen></iframe>
-        </div>
-        <div class="detail-section">
-          <h3>Overview &amp; Achievement</h3>
-          <p>
-            IHMC Quix is a powered 8-actuator lower-limb medical exoskeleton engineered for individuals with complete spinal cord injuries (SCI). The device competed in the global 2020 Cybathlon and Toyota Mobility Unlimited Challenge, placing in the top tiers worldwide.
-          </p>
-        </div>
-        <div class="detail-section">
-          <h3>16-Sensor Center of Pressure (COP) Sole</h3>
-          <p>
-            To supply the control architecture with real-time foot contact states, I developed custom sensorized footplates:
-          </p>
-          <ul>
-            <li><strong>Urethane Rubber Encapsulation:</strong> Developed precision liquid urethane molding processes to securely pot pressure-sensitive elements into rugged soles.</li>
-            <li><strong>16-Sensor Sensor Array:</strong> Designed and calibrated a 16-sensor distributed matrix across heel, arch, metatarsal, and toe regions.</li>
-            <li><strong>Real-Time Visualization:</strong> Engineered communication and data streaming protocols to visualize 2D COP trajectory during human pilot walking.</li>
-          </ul>
-        </div>
-        <div class="detail-section">
-          <h3>Active Cooling Thermal Backpack &amp; Quick-Swap Battery</h3>
-          <ul>
-            <li><strong>SolidWorks CFD Airflow:</strong> Conducted internal thermal fluid flow simulations to optimize inlet and outlet ventilation ports on the electronic backpack, integrating active forced-air cooling fans with conductive aluminum baseplate heat dissipation.</li>
-            <li><strong>Leaf-Spring Battery Mount:</strong> Designed a four-sided leaf-spring locking mechanism enabling quick-swap battery replacement during competition maneuvers, functioning seamlessly like an industrial drill battery interface.</li>
-          </ul>
-        </div>
-        <div class="detail-section">
-          <h3>Carbon Fiber Thigh Cuffs (3-6-3 Layup)</h3>
-          <p>
-            Exoskeleton cuffs must safely distribute high interaction forces across paralyzed limbs without creating localized pressure ulcers:
-          </p>
-          <ul>
-            <li>Engineered three-part modular tooling molds to manufacture oversized composite thigh cuffs.</li>
-            <li>Formulated a customized 3-6-3 mono-6-mono pre-preg carbon fiber layup schedule to achieve optimal directional stiffness and compliance.</li>
-            <li>Finished edges with tailored rubber edging and softgood padding to prevent tissue shearing.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+<h2 id="modal-nadia-title">IHMC Humanoid NADIA</h2>
 
-  <!-- MODAL 3: LARRE -->
-  <div id="modal-larre" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-larre')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-larre')">&times;</button>
-      <div class="modal-header">
-        <span class="badge thesis">MS Thesis Research • WPI</span>
-        <h2>Quasi-Passive Wrap Spring Clutch Knee Joint (LARRE)</h2>
-        <p class="modal-lead">Published in ASME IDETC-CIE 2020 &amp; Master's Thesis at Worcester Polytechnic Institute</p>
-      </div>
-      <div class="modal-body">
-        <div class="detail-section">
-          <h3>Research Objective</h3>
-          <p>
-            Standard powered exoskeleton knee joints demand heavy gearboxes and high continuous electrical power to support body weight during stance. My thesis designed, manufactured, and experimentally validated a quasi-passive knee joint based on a wrap-spring clutch/brake architecture capable of mechanically locking under stance loads with near-zero electrical power consumption.
-          </p>
-        </div>
-        <div class="detail-section">
-          <h3>Engineering &amp; Manufacturing Execution</h3>
-          <ul>
-            <li><strong>Mechanism Trade Study:</strong> Benchmarked magneto-rheological fluids, pawl-ratchet drives, friction plates, and wrap-spring clutches across weight, cost, parasitic power, and holding torque.</li>
-            <li><strong>High-Tolerance Arbor Machining:</strong> Programmed CAM toolpaths in ESPRIT and CNC-machined custom steel arbor drums with micron-level cylindrical tolerances and surface finishes to ensure repeatable friction engagement.</li>
-            <li><strong>Dynamic Dynamometer Characterization:</strong> Tested full-scale assemblies on a custom test bench to map engagement latency, release torque, holding capacity under human-equivalent bodyweight moments, and fatigue life.</li>
-          </ul>
-        </div>
-        <div class="detail-section">
-          <h3>Publications</h3>
-          <p>
-            • <em>Subra Mani, V.A., Goldfarb, N., Fischer, G.S.</em>, "Design, Development and Characterization of a Wrap Spring Clutch/Brake mechanism as a knee joint for an Assistive Exoskeleton", <strong>ASME IDETC-CIE 2020</strong>.<br/>
-            • <em>Subra Mani, V.A.</em>, Master's Thesis, Worcester Polytechnic Institute.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
+</div>
+<div class="modal-body"><section class="pair"><a href="images/3-0.webp" rel="noopener" target="_blank" title="Enlarge NADIA"><img alt="NADIA" loading="lazy" src="images/3-0.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>NADIA</h3><p>I wanted NADIA to be able to lean forward to pick something up or get back on its feet after a fall. That meant giving the torso more freedom to move while leaving room for the hydraulic power unit, electronics and battery. I also explored how much weight we could take off the shins and feet.</p></div></section><section class="pair"><a href="images/3-1.webp" rel="noopener" target="_blank" title="Enlarge Instrumented Carbon Fiber Feet"><img alt="Instrumented Carbon Fiber Feet" loading="lazy" src="images/3-1.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Instrumented Carbon Fiber Feet</h3><p>A six-axis force/torque sensor helps locate the center of pressure under each foot, but it also adds weight at the end of the leg. Could the foot itself do the sensing? I measured the stiffness of the DRC Atlas feet and used those measurements to design several carbon fiber feet with strain gauges for estimating ground reaction forces.</p></div></section><section class="pair"><a href="images/3-2.webp" rel="noopener" target="_blank" title="Enlarge 3 Degree of Freedom Torso Joint"><img alt="3 Degree of Freedom Torso Joint" loading="lazy" src="images/3-2.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>3 Degree of Freedom Torso Joint</h3><p>We considered reusing NADIA’s cycloidal shoulder actuator for torso yaw. It met our speed, torque and backlash requirements, but load tests and finite element analysis showed it couldn’t withstand the torso’s 300 N·m moment load.</p>
+<p style="margin-top:0.8em">For pitch and roll, I explored a push-push hydraulic arrangement. Keeping both sides pressurized helped limit backlash and produce similar torque in both directions. I used the optimized mounting points, actuator forces and crank lengths in CAD to keep the linkage compact throughout its travel.</p></div></section><section class="pair"><a href="images/3-3.webp" rel="noopener" target="_blank" title="Enlarge Custom Hydraulic Actuator Assembly and Pressure Test"><img alt="Custom Hydraulic Actuator Assembly and Pressure Test" loading="lazy" src="images/3-3.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Custom Hydraulic Actuator Assembly and Pressure Test</h3><p>The valve openings were small enough that machining debris could interfere with operation. We ultrasonically cleaned the parts, assembled the piston, manifold and seals, then flushed the cylinder overnight at low pressure.</p>
+<p style="margin-top:0.8em">We raised the pressure in steps from 100 to 3,000 psi. Once we saw no leaks at maximum pressure, we cycled the cylinder to check its motion. We planned to measure static and dynamic friction next to compare seal designs.</p></div></section><div class="detail-section videos"><h3>Video demonstrations</h3><a class="read" href="https://www.youtube.com/watch?v=_mQJw8VhZ7w" rel="noopener" target="_blank">Nadia - A Next Generation Humanoid Robot ↗</a><a class="read" href="https://www.youtube.com/watch?v=3u5kjX-E-BY" rel="noopener" target="_blank">Torso Joint for a Humanoid Robot ↗</a><a class="read" href="https://www.youtube.com/watch?v=f1kvKNPKT7I" rel="noopener" target="_blank">Just Another Hydraulic Actuator (JAHA) ↗</a></div></div>
+</div>
+</div>
 
-  <!-- MODAL 4: EVA -->
-  <div id="modal-eva" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-eva')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-eva')">&times;</button>
-      <div class="modal-header">
-        <span class="badge exo">Rehabilitation Robotics</span>
-        <h2>IHMC Exoskeleton EVA</h2>
-        <p class="modal-lead">Lower-Limb Powered Robotic System for Clinical Mobility Trials</p>
-      </div>
-      <div class="modal-body">
-        <div class="video-container">
-          <iframe src="https://www.youtube-nocookie.com/embed/6blTqkGVWWU" title="IHMC EVA Pilot Testing" allowfullscreen></iframe>
-        </div>
-        <div class="detail-section">
-          <h3>System Engineering</h3>
-          <p>
-            EVA was developed at IHMC as an advanced powered exoskeleton platform specifically targeting gait rehabilitation for individuals with neuromuscular impairment. The hardware features high-power joint actuators, modular link adjustments, and embedded strain sensing.
-          </p>
-        </div>
-        <div class="detail-section">
-          <h3>Key Responsibilities &amp; Outcomes</h3>
-          <ul>
-            <li><strong>Joint Alignment &amp; Structural Kinematics:</strong> Maintained structural integrity of hip and knee joints during cyclic pilot load profiles.</li>
-            <li><strong>Sensor Wiring &amp; Strain Relief:</strong> Executed custom cable molding to protect embedded encoder and load cell signal lines against continuous dynamic flexion.</li>
-            <li><strong>Pilot Interaction Tuning:</strong> Collaborated on assistive torque trajectories to ensure natural physiological gait transitions.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+<div aria-labelledby="modal-quix-title" aria-modal="true" class="modal-overlay" id="modal-quix" onclick="closeModalOnBackdrop(event, 'modal-quix')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-quix')">×</button>
+<div class="modal-header">
 
-  <!-- MODAL 5: JUMP AUGMENTER -->
-  <div id="modal-jump" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-jump')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-jump')">&times;</button>
-      <div class="modal-header">
-        <span class="badge prop">Propulsion &amp; Biomechanics</span>
-        <h2>Cold Gas Propulsion Jump Augmentation System</h2>
-        <p class="modal-lead">Biomechanical Modeling, Supersonic Nozzle CFD, and Hardware Fabrication</p>
-      </div>
-      <div class="modal-body">
-        <div class="detail-section">
-          <h3>Concept &amp; Abaqus Dynamic Simulation</h3>
-          <p>
-            This self-funded R&amp;D project investigated whether human vertical jump height could be dramatically augmented using an impulsive wearable cold-gas thruster:
-          </p>
-          <ul>
-            <li><strong>Abaqus Spring-Mass Dynamic Model:</strong> Built an analytical spring-mass human drop-jump simulation in Abaqus. Instead of applying conventional constant force, the model evaluated an impulsive force pulse injected strictly at the mechanical rebound phase of the jump.</li>
-            <li><strong>Force Timing:</strong> Proved analytically that delivering a targeted impulse during positive center-of-mass acceleration yields maximum vertical velocity with minimum propulsive mass.</li>
-          </ul>
-        </div>
-        <div class="detail-section">
-          <h3>De Laval Convergent-Divergent Nozzle Design</h3>
-          <ul>
-            <li><strong>Gas Dynamics:</strong> Derived analytical equations for a supersonic De Laval nozzle to maximize exit velocity and thrust-to-weight ratio.</li>
-            <li><strong>SolidWorks Compressible Flow CFD:</strong> Ran CFD flow simulations to verify Mach number distributions, expansion shockwaves, and mass flow rates against analytical equations.</li>
-            <li><strong>CNC Lathe Manufacturing:</strong> Precision-machined the nozzle on a CNC lathe. Empirical testing revealed flow limitations within commercial regulators, defining future specifications for custom high-flow pneumatic valves.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+<h2 id="modal-quix-title">IHMC Internship Exo QUIX</h2>
 
-  <!-- MODAL 6: LANDING GEAR -->
-  <div id="modal-gear" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-gear')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-gear')">&times;</button>
-      <div class="modal-header">
-        <span class="badge aero">Aerospace Engineering</span>
-        <h2>Variable Damping Nose Landing Gear</h2>
-        <p class="modal-lead">BS Capstone: Non-Linear Hydraulic Damping for Unmanned Aerial Vehicles</p>
-      </div>
-      <div class="modal-body">
-        <div class="detail-section">
-          <h3>Problem Statement</h3>
-          <p>
-            Standard fixed-orifice oleo-pneumatic dampers in UAV nose landing gear exhibit sluggish settling times, high peak rebound forces, and non-critical damping ratios across fluctuating touchdown velocities.
-          </p>
-        </div>
-        <div class="detail-section">
-          <h3>Tapered Metering Pin Mechanism</h3>
-          <ul>
-            <li><strong>Tapered Variable Orifice:</strong> Engineered a variable-damping oleo-pneumatic strut featuring a tapered metering pin that continuously modifies the fluid orifice area as a function of piston stroke.</li>
-            <li><strong>Nonlinear MATLAB Simulation:</strong> Modeled the dynamic fluid equations, pressure differentials, and discharge coefficients in MATLAB to tune the pin taper geometry for near-critical damping.</li>
-            <li><strong>Abaqus 1D Dynamic Shock Modeling:</strong> Validated the mathematical model through Abaqus impact simulations, demonstrating faster settling times and reduced peak forces compared to conventional constant dampers.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+</div>
+<div class="modal-body"><section class="pair"><a href="images/5-0.webp" rel="noopener" target="_blank" title="Enlarge QUIX Exoskeleton"><img alt="QUIX Exoskeleton" loading="lazy" src="images/5-0.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>QUIX Exoskeleton</h3><p>I joined the QUIX team as an intern, starting with a pressure-sensing sole. As I moved into the mechanical lead role, my work expanded to the hardware the pilot wore and operated, along with the actuator maintenance and testing needed for competition.</p></div></section><section class="pair"><a href="images/5-1.webp" rel="noopener" target="_blank" title="Enlarge Foot Sole Using Pressure Sensors to Estimate Center of Pressure"><img alt="Foot Sole Using Pressure Sensors to Estimate Center of Pressure" loading="lazy" src="images/5-1.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Foot Sole Using Pressure Sensors to Estimate Center of Pressure</h3><p>I learned to mold urethane rubber by making a sole with a single pressure sensor. Once I could calibrate the sensor and display its force reading, I built a version with 16 sensors distributed across the sole. I used those readings to visualize how the center of pressure moved under the foot during walking.</p></div></section><section class="pair"><a href="images/5-2.webp" rel="noopener" target="_blank" title="Enlarge Battery Covers and Backpack"><img alt="Battery Covers and Backpack" loading="lazy" src="images/5-2.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Battery Covers and Backpack</h3><p>The backpack electronics were getting hot, so I added a fan to supplement the cooling provided by the backplate. I also redesigned the housing for a larger battery. Leaf springs on the sides and top held it in place while letting the team slide it out like a drill battery between maneuvers.</p></div></section><section class="pair"><a href="images/5-3.webp" rel="noopener" target="_blank" title="Enlarge Carbon Fiber Thigh Cuffs"><img alt="Carbon Fiber Thigh Cuffs" loading="lazy" src="images/5-3.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Carbon Fiber Thigh Cuffs</h3><p>The cuffs had to spread the load across the thigh without creating pressure points. With the team’s help, I learned to design the molds and lay up the carbon fiber. Each cuff was large enough to need a three-part mold. After curing, we trimmed the edges and added rubber to reduce chafing.</p></div></section><section class="pair"><a href="images/5-4.webp" rel="noopener" target="_blank" title="Enlarge Crutch User Interface"><img alt="Crutch User Interface" loading="lazy" src="images/5-4.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Crutch User Interface</h3><p>The pilot controlled QUIX from the crutches. I had to keep the buttons within easy reach while fitting the electronics into the grip and routing a USB cable to the backpack. I added access slots for programming. We also planned tactile feedback for foot contact, but ran out of time to implement it.</p></div></section><section class="pair"><a href="images/5-5.webp" rel="noopener" target="_blank" title="Enlarge Actuator Testing and Assembly"><img alt="Actuator Testing and Assembly" loading="lazy" src="images/5-5.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Actuator Testing and Assembly</h3><p>Whenever we took an actuator apart for a repair or modification, we had to check it again before competition. I worked through the sensor calibration procedure after reassembly and ran cyclic load tests to check actuator performance.</p></div></section><h3 class="resources">Related links</h3><a class="read" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9513976/" rel="noopener" target="_blank">Read full article ↗</a><div class="detail-section videos"><h3>Video demonstrations</h3><a class="read" href="https://www.youtube.com/watch?v=ctgXhJZEHQw" rel="noopener" target="_blank">IHMC Team Quix Mobility Unlimited Challenge Task 2 ↗</a><a class="read" href="https://www.youtube.com/watch?v=vB395g3WYrs" rel="noopener" target="_blank">IHMC Team Quix Mobility Unlimited Challenge Task 1 ↗</a><a class="read" href="https://www.youtube.com/watch?v=i9_Y5NIyB1w" rel="noopener" target="_blank">IHMC Team Quix Assembly Update Feb/2020 ↗</a><a class="read" href="https://www.youtube.com/watch?v=9GQK3GUsnYI" rel="noopener" target="_blank">IHMC Team Quix Mobility Unlimited Challenge Task 3 ↗</a><a class="read" href="https://www.youtube.com/watch?v=199NezH93Nc" rel="noopener" target="_blank">FootPad Center of Pressure Estimation ↗</a></div></div>
+</div>
+</div>
 
-  <!-- MODAL 7: DUAL STATOR MOTOR -->
-  <div id="modal-motor" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-motor')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-motor')">&times;</button>
-      <div class="modal-header">
-        <span class="badge motor">Electromechanical Actuation</span>
-        <h2>Dual Stator Dual Rotor (DSDR) Electric Motor</h2>
-        <p class="modal-lead">Quasi-Direct Drive (QDD) High-Torque-Density Actuator Architecture</p>
-      </div>
-      <div class="modal-body">
-        <div class="detail-section">
-          <h3>Motivation</h3>
-          <p>
-            High-ratio gearboxes add excessive reflected inertia, mechanical backlash, and friction, severely degrading open-loop torque control and backdrivability in legged robots. Direct-drive and QDD motors solve this but typically suffer from low torque output per unit mass.
-          </p>
-        </div>
-        <div class="detail-section">
-          <h3>Topology &amp; Prototyping</h3>
-          <ul>
-            <li>Investigated concentric dual-stator dual-rotor configurations (combining internal and external air gaps) to double effective electromagnetic shear area.</li>
-            <li>Evaluated both inrunner and outrunner topologies for thermal conduction paths and torque output.</li>
-            <li>Built experimental prototypes to benchmark open-loop torque control bandwidth and thermal saturation thresholds for robot joints.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+<div aria-labelledby="modal-larre-title" aria-modal="true" class="modal-overlay" id="modal-larre" onclick="closeModalOnBackdrop(event, 'modal-larre')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-larre')">×</button>
+<div class="modal-header">
 
-  <!-- MODAL 8: VOICE COIL -->
-  <div id="modal-vca" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-vca')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-vca')">&times;</button>
-      <div class="modal-header">
-        <span class="badge actuator">Novel Actuators</span>
-        <h2>Dual-Pole Solenoid &amp; Voice Coil Actuator</h2>
-        <p class="modal-lead">Direct Linear Drive with Controlled Electromagnetic Compliance</p>
-      </div>
-      <div class="modal-body">
-        <div class="detail-section">
-          <h3>Design &amp; Investigation</h3>
-          <p>
-            Rotary-to-linear linkages add unwanted mechanical mass and complexity to robotic joints. This project investigated whether a customized dual-pole solenoid configuration could achieve controllable dynamic response with reduced thermal penalties.
-          </p>
-          <ul>
-            <li><strong>L298N Drive Setup:</strong> Designed an experimental testbed driven by an L298N H-bridge controller running dual-speed and bidirectional current pulses.</li>
-            <li><strong>Thermal Dissipation:</strong> Demonstrated that split dual-pole winding geometries drastically reduced steady-state heat generation compared to standard single-coil solenoids.</li>
-            <li><strong>Virtual Spring Dynamics:</strong> Programmed closed-loop position states that exhibited tunable spring-like elastic compliance for robotic foot impact absorption.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+<h2 id="modal-larre-title">MS Thesis Exo LARRE</h2>
 
-  <!-- MODAL 9: EXOSUIT -->
-  <div id="modal-exosuit" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-exosuit')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-exosuit')">&times;</button>
-      <div class="modal-header">
-        <span class="badge soft">Wearable Systems</span>
-        <h2>Ankle &amp; Hip Compliant Assistive Exosuit</h2>
-        <p class="modal-lead">Low-Cost, Non-AI Gait-Synchronized Assistive Exoskeleton</p>
-      </div>
-      <div class="modal-body">
-        <div class="detail-section">
-          <h3>Hardware &amp; Control Strategy</h3>
-          <p>
-            Most modern exoskeletons rely on complex, computationally heavy AI frameworks and expensive multi-sensor arrays. This prototype proved that effective biological gait assistance can be achieved with lightweight, cost-effective hardware:
-          </p>
-          <ul>
-            <li><strong>MJBots Brushless Drive:</strong> Integrated an ultra-compact MJBots brushless motor and high-resolution driver coupled to an ankle pulley via high-tensile Bowden cable transmission.</li>
-            <li><strong>Heel Contact Timing:</strong> Deployed two robust pressure switches across the heel strike zone to detect midstance transition mechanically, eliminating algorithmic latency.</li>
-            <li><strong>Variable Stiffness Emulation:</strong> The motor acts as a high-stiffness virtual spring delivering up to <strong>70 N</strong> of assistive plantarflexion torque during terminal stance, maintaining minimal background cable tension during swing.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+</div>
+<div class="modal-body"><section class="pair"><a href="images/6-0.webp" rel="noopener" target="_blank" title="Enlarge Wrap Spring Clutch/Brake Mechanism"><img alt="Wrap Spring Clutch/Brake Mechanism" loading="lazy" src="images/6-0.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Wrap Spring Clutch/Brake Mechanism</h3><p>After selecting the wrap spring mechanism, I worked out its dimensions and 3D-printed a functional prototype to see whether the brake would engage. That test gave me the confidence to design the complete assembly in SolidWorks. The most critical dimension was the fit between the spring and the arbor it wrapped around.</p></div></section><section class="pair"><a href="images/6-1.webp" rel="noopener" target="_blank" title="Enlarge LARRE Rehabilitation Exoskeleton"><img alt="LARRE Rehabilitation Exoskeleton" loading="lazy" src="images/6-1.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>LARRE Rehabilitation Exoskeleton</h3><p>I machined the components in-house to hold the required tolerances and learn the manufacturing process firsthand. I used ESPRIT for CAM and MATLAB and Python for control and testing. The knee joint held the torque it was designed for. My thesis and conference presentation below cover the characterization tests.</p></div></section><h3 class="resources">Related links</h3><a class="read" href="https://doi.org/10.1115/DETC2020-22444" rel="noopener" target="_blank">Open ASME paper ↗</a><a class="read" href="https://digital.wpi.edu/concern/etds/m900nw988?locale=en" rel="noopener" target="_blank">WPI thesis record ↗</a><a class="read" href="https://digital.wpi.edu/downloads/g732dc43p" rel="noopener" target="_blank">Read thesis PDF ↗</a><div class="detail-section videos"><h3>Video demonstrations</h3><a class="read" href="https://www.youtube.com/watch?v=seSUZI4j7iI" rel="noopener" target="_blank">Wrap Spring Knee Joint Mechanism ↗</a><a class="read" href="https://www.youtube.com/watch?v=iipVoDskM6E" rel="noopener" target="_blank">ASME IDETC 2020 Conference Presentation ↗</a></div></div>
+</div>
+</div>
 
-  <!-- MODAL 10: GAIT TRIALS -->
-  <div id="modal-gait" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-gait')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-gait')">&times;</button>
-      <div class="modal-header">
-        <span class="badge biomech">Dynamic Simulation</span>
-        <h2>Human Gait Kinematics &amp; Dynamic Simulation</h2>
-        <p class="modal-lead">Vicon Motion Tracking, Multi-Segment IMUs, and Python Biomechanical Models</p>
-      </div>
-      <div class="modal-body">
-        <div class="detail-section">
-          <h3>Project Objective</h3>
-          <p>
-            Developed a high-fidelity dynamic simulation of human walking by capturing, filtering, and modeling experimental biomechanical data across human subjects.
-          </p>
-        </div>
-        <div class="detail-section">
-          <h3>Experimental Methodology</h3>
-          <ul>
-            <li><strong>Contoured IMU Mounting Brackets:</strong> Designed and 3D-printed custom, anatomically contoured limb brackets that conform securely to various thigh and shank profiles via slotted Velcro straps, eliminating sensor slippage artifacts.</li>
-            <li><strong>Sensor Fusion:</strong> Recorded gait cycles using 20 Vicon optical markers tracked by high-speed infrared cameras synchronized with 7 body-mounted IMUs.</li>
-            <li><strong>Dynamic Modeling:</strong> Post-processed kinematic trajectory and ground reaction data in Python and Vicon Nexus to drive dynamic multi-link walking simulations.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+<div aria-labelledby="modal-eva-title" aria-modal="true" class="modal-overlay" id="modal-eva" onclick="closeModalOnBackdrop(event, 'modal-eva')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-eva')">×</button>
+<div class="modal-header">
 
-  <!-- MODAL 11: BALANCE ROBOT -->
-  <div id="modal-balance" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-balance')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-balance')">&times;</button>
-      <div class="modal-header">
-        <span class="badge control">Control Systems</span>
-        <h2>Two-Wheeled Self-Balancing Inverted Pendulum</h2>
-        <p class="modal-lead">State Estimation, IMU Filtering, and Disturbance Rejection</p>
-      </div>
-      <div class="modal-body">
-        <div class="detail-section">
-          <h3>System Overview</h3>
-          <p>
-            Engineered a standalone two-wheeled inverted pendulum testbed from the ground up to validate real-time state estimation algorithms and closed-loop balance stabilization.
-          </p>
-          <ul>
-            <li><strong>IMU Sensor Fusion:</strong> Combined accelerometer and gyroscopic rate signals through complementary filtering to obtain zero-drift tilt angle calculations under dynamic platform accelerations.</li>
-            <li><strong>PID Parameter Tuning:</strong> Tuned proportional, integral, and derivative gain matrices to balance rapid impulse disturbance rejection with minimum actuator saturation and chattering.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+<h2 id="modal-eva-title">IHMC Exo EVA</h2>
 
-  <!-- MODAL 12: PID VELOCITY -->
-  <div id="modal-pid" class="modal-overlay" onclick="closeModalOnBackdrop(event, 'modal-pid')">
-    <div class="modal-window">
-      <button class="modal-close" onclick="closeModal('modal-pid')">&times;</button>
-      <div class="modal-header">
-        <span class="badge control">Control Systems</span>
-        <h2>PID Closed-Loop Velocity &amp; Dynamic Wheelie Control</h2>
-        <p class="modal-lead">Precision Encoder Feedback, Transient Response Tuning, and Equilibrium Inversion</p>
-      </div>
-      <div class="modal-body">
-        <div class="detail-section">
-          <h3>Objective &amp; Control Strategy</h3>
-          <p>
-            Designed a custom dual-motor robotic platform to analyze non-linear transient dynamics under closed-loop velocity and torque feedback:
-          </p>
-          <ul>
-            <li><strong>Encoder Feedback Loop:</strong> Implemented real-time quadrature encoder tracking to govern closed-loop velocity control across varied rolling friction surfaces.</li>
-            <li><strong>Dynamic Wheelie Mode:</strong> Tuned torque command injection at the drive wheels to intentionally pop up into a balanced wheelie state, evaluating equilibrium recovery under aggressive step inputs.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
+</div>
+<div class="modal-body"><section class="pair"><a href="images/4-0.webp" rel="noopener" target="_blank" title="Enlarge EVA Load-Bearing Exoskeleton"><img alt="EVA Load-Bearing Exoskeleton" loading="lazy" src="images/4-0.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>EVA Load-Bearing Exoskeleton</h3><p>The challenge was to transfer the weight of a backpack to the ground while letting the wearer move naturally. I used full-scale prototypes to see where the hip linkage restricted motion and how well it transmitted assistance during walking and squatting.</p></div></section><section class="pair"><a href="images/4-1.webp" rel="noopener" target="_blank" title="Enlarge Mark 0 – 3 Degree of Freedom Hip Joint"><img alt="Mark 0 – 3 Degree of Freedom Hip Joint" loading="lazy" src="images/4-1.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Mark 0 – 3 Degree of Freedom Hip Joint</h3><p>I used a CubeMars AK10-9 for hip flexion and extension, a passive pin joint for side-to-side motion and a serial linkage for internal and external rotation. During load tests, we locked the roll joint with locating pins. During walking, the yaw linkage moved freely and we had no sensor measuring its position. That made the hip difficult to control.</p></div></section><section class="pair"><a href="images/4-2.webp" rel="noopener" target="_blank" title="Enlarge Mark 1 – 2 Degree of Freedom Hip Joint"><img alt="Mark 1 – 2 Degree of Freedom Hip Joint" loading="lazy" src="images/4-2.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Mark 1 – 2 Degree of Freedom Hip Joint</h3><p>We removed the yaw linkage and integrated the powered pitch and passive roll joints into a breathing apparatus harness. This gave us a reliable platform to test walking, squatting and gravity compensation controllers. But when wearers tried to make a tight turn or pick something up, the hip resisted the rotation they needed.</p></div></section><section class="pair"><a href="images/4-3.webp" rel="noopener" target="_blank" title="Enlarge Mark 1.5 – 3 Degree of Freedom Compliant Hip Joint"><img alt="Mark 1.5 – 3 Degree of Freedom Compliant Hip Joint" loading="lazy" src="images/4-3.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Mark 1.5 – 3 Degree of Freedom Compliant Hip Joint</h3><p>Feedback from wearers pointed to excessive stiffness in yaw. I printed several carbon fiber reinforced designs on a Markforged printer and load-tested them in different print orientations. I found an orientation that kept the hip stiff in pitch while allowing it to twist in yaw. Wearers preferred different amounts of flexibility. For the next iteration, I wanted to tune that stiffness for each person and move from printed parts to molded carbon fiber.</p></div></section><section class="pair"><a href="images/4-4.webp" rel="noopener" target="_blank" title="Enlarge Mark 2.0 – High Torque Low Profile Cycloidal Drive"><img alt="Mark 2.0 – High Torque Low Profile Cycloidal Drive" loading="lazy" src="images/4-4.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Mark 2.0 – High Torque Low Profile Cycloidal Drive</h3><p>The AK10-9 was rated at 20 N·m and could reach 40 rad/s. We estimated that 12–15 rad/s would cover our dynamic tasks, so we had speed to trade for torque. We also needed a narrower actuator because the motor and driver got in the way of the wearer’s arm swing.</p></div></section><section class="pair"><a href="images/4-5.webp" rel="noopener" target="_blank" title="Enlarge Mark 2.0 – Actuator Assembly"><img alt="Mark 2.0 – Actuator Assembly" loading="lazy" src="images/4-5.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Mark 2.0 – Actuator Assembly</h3><p>I worked with the team to fit a cycloidal reducer inside an outrunner motor. We wanted more torque for lifting and pushing a loaded cart while retaining the backdrivability and open-loop torque control of our quasi-direct-drive actuator. The design added parts, and we were still characterizing the prototype at this stage.</p></div></section><div class="detail-section videos"><h3>Video demonstrations</h3><a class="read" href="https://www.youtube.com/watch?v=wC5rICxU2e0" rel="noopener" target="_blank">Introducing: The Eva Exoskeleton ↗</a><a class="read" href="https://www.youtube.com/watch?v=NJuU6cA73oQ" rel="noopener" target="_blank">Mk1-A Compliant Hip Design for Load Bearing Exoskeletons ↗</a><a class="read" href="https://www.youtube.com/watch?v=7RNefHnCwf0" rel="noopener" target="_blank">Mark 1 Hip Prototype ↗</a><a class="read" href="https://www.youtube.com/watch?v=vIYGB6R-ABE" rel="noopener" target="_blank">Mark 0 Hip Design Prototype ↗</a></div></div>
+</div>
+</div>
 
-  <!-- Interactive JavaScript for Seamless Modals -->
-  <script>
-    function openModal(id) {
-      const modal = document.getElementById(id);
-      if (modal) {
-        modal.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-    }
+<div aria-labelledby="modal-jump-title" aria-modal="true" class="modal-overlay" id="modal-jump" onclick="closeModalOnBackdrop(event, 'modal-jump')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-jump')">×</button>
+<div class="modal-header">
 
-    function closeModal(id) {
-      const modal = document.getElementById(id);
-      if (modal) {
-        modal.classList.remove('active');
-        document.body.style.overflow = 'auto';
-      }
-    }
+<h2 id="modal-jump-title">Concept Testing WEARABLE DEVICE</h2>
 
-    function closeModalOnBackdrop(event, id) {
-      if (event.target === document.getElementById(id)) {
-        closeModal(id);
-      }
-    }
+</div>
+<div class="modal-body"><section class="pair"><a href="images/14-0.webp" rel="noopener" target="_blank" title="Enlarge Wearable Device"><img alt="Wearable Device" loading="lazy" src="images/14-0.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Wearable Device</h3><p>This started as a class project. The first simulation looked promising enough that I decided to fund a prototype myself. I chose cold gas propulsion because I wanted a wearable system that could deliver a large force for its weight.</p></div></section><section class="pair"><a href="images/14-1.webp" rel="noopener" target="_blank" title="Enlarge Abaqus Drop Test"><img alt="Abaqus Drop Test" loading="lazy" src="images/14-1.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Abaqus Drop Test</h3><p>I modeled a drop jump in Abaqus using a mass and a spring. I started with a target jump height, calculated the extra force needed to reach it and applied that force as the spring rebounded. I could then see how the extra force changed the motion of the mass.</p></div></section><section class="pair"><a href="images/14-2.webp" rel="noopener" target="_blank" title="Enlarge Nozzle Flow Simulation"><img alt="Nozzle Flow Simulation" loading="lazy" src="images/14-2.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Nozzle Flow Simulation</h3><p>I used an analytical model to size a convergent-divergent nozzle, then built the geometry in SolidWorks. I compared the Mach number and exit velocity from the flow simulation with my analytical predictions.</p></div></section><section class="pair"><a href="images/14-3.webp" rel="noopener" target="_blank" title="Enlarge Machined Nozzle"><img alt="Machined Nozzle" loading="lazy" src="images/14-3.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Machined Nozzle</h3><p>I machined the nozzle once the model gave me dimensions I could build. The first bench test was inconclusive. I suspected the pressure regulator was restricting flow, but I didn’t have the time or funding to build or buy a replacement to test that explanation.</p></div></section></div>
+</div>
+</div>
 
-    document.addEventListener('keydown', function(e) {
-      if (e.key === 'Escape') {
-        const activeModals = document.querySelectorAll('.modal-overlay.active');
-        activeModals.forEach(m => {
-          m.classList.remove('active');
-        });
-        document.body.style.overflow = 'auto';
-      }
-    });
-  </script>
+<div aria-labelledby="modal-gear-title" aria-modal="true" class="modal-overlay" id="modal-gear" onclick="closeModalOnBackdrop(event, 'modal-gear')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-gear')">×</button>
+<div class="modal-header">
 
+<h2 id="modal-gear-title">BS Final Project LANDING GEAR</h2>
+
+</div>
+<div class="modal-body"><section class="pair"><a href="images/8-0.webp" rel="noopener" target="_blank" title="Enlarge Landing Gear Model"><img alt="Landing Gear Model" loading="lazy" src="images/8-0.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Landing Gear Model</h3><p>The original nose gear used a constant damper. After touchdown, the strut took too long to settle and its response was short of critical damping. I built a one-dimensional model in Abaqus to compare the existing strut with a variable damper.</p></div></section><section class="pair"><a href="images/8-1.webp" rel="noopener" target="_blank" title="Enlarge Tapered Metering Pin"><img alt="Tapered Metering Pin" loading="lazy" src="images/8-1.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Tapered Metering Pin</h3><p>I added a tapered metering pin to the piston of the oleo-pneumatic strut. As the piston moves, a different section of the pin passes through the orifice, changing the area available for fluid flow. I modeled that change in MATLAB to calculate the flow rate and damping coefficient throughout the stroke.</p></div></section><section class="pair"><a href="images/8-2.webp" rel="noopener" target="_blank" title="Enlarge Settling Response"><img alt="Settling Response" loading="lazy" src="images/8-2.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Settling Response</h3><p>In the simulation, the variable damper reached critical damping and settled faster than the original design. The two response curves show how changing the orifice area affected the time it took the strut to settle after impact.</p></div></section></div>
+</div>
+</div>
+
+<div aria-labelledby="modal-motor-title" aria-modal="true" class="modal-overlay" id="modal-motor" onclick="closeModalOnBackdrop(event, 'modal-motor')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-motor')">×</button>
+<div class="modal-header">
+
+<h2 id="modal-motor-title">Concept Testing DUAL STATOR ROTOR MOTOR</h2>
+
+</div>
+<div class="modal-body"><section class="pair"><a href="images/13-0.webp" rel="noopener" target="_blank" title="Enlarge Dual Stator Rotor Motor"><img alt="Dual Stator Rotor Motor" loading="lazy" src="images/13-0.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Dual Stator Rotor Motor</h3><p>A gearbox lets a high-speed motor produce more joint torque, but it also makes it harder to control torque directly. I wanted to see how much of that work the motor itself could do while keeping rotor inertia low. I explored dual-stator, dual-rotor designs in both inrunner and outrunner configurations. The videos show the two concept tests.</p></div></section><div class="detail-section videos"><h3>Video demonstrations</h3><a class="read" href="https://www.youtube.com/watch?v=HWC-RmtI5jg" rel="noopener" target="_blank">Dual Stator Dual Rotor Concept Testing - Inrunner ↗</a><a class="read" href="https://www.youtube.com/watch?v=eI4YrQGYHfg" rel="noopener" target="_blank">Dual Stator Dual Rotor Concept Testing - Outrunner ↗</a></div></div>
+</div>
+</div>
+
+<div aria-labelledby="modal-vca-title" aria-modal="true" class="modal-overlay" id="modal-vca" onclick="closeModalOnBackdrop(event, 'modal-vca')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-vca')">×</button>
+<div class="modal-header">
+
+<h2 id="modal-vca-title">Concept Testing VOICE COIL ACTUATOR</h2>
+
+</div>
+<div class="modal-body"><section class="pair"><a href="images/12-0.webp" rel="noopener" target="_blank" title="Enlarge Dual-Pole Voice Coil Actuator"><img alt="Dual-Pole Voice Coil Actuator" loading="lazy" src="images/12-0.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Dual-Pole Voice Coil Actuator</h3><p>I wanted to see how a solenoid would behave with two windings. I drove the prototype at two speeds with an L298N and found it easy to control. In these early tests, it also seemed to produce less heat than a conventional solenoid.</p>
+<p style="margin-top:0.8em">I then tried position control and noticed a spring-like response. The videos show the behavior that made me want to investigate it further.</p></div></section><div class="detail-section videos"><h3>Video demonstrations</h3><a class="read" href="https://www.youtube.com/watch?v=m_d_83sRtcM" rel="noopener" target="_blank">Voice Coil Actuator Control 1 ↗</a><a class="read" href="https://www.youtube.com/watch?v=GfpcPHuJgQ0" rel="noopener" target="_blank">Voice Coil Actuator Control 2 ↗</a><a class="read" href="https://www.youtube.com/watch?v=pJSQhCo8tbw" rel="noopener" target="_blank">Voice Coil Actuator Control 3 ↗</a><a class="read" href="https://www.youtube.com/watch?v=_Osv3iwSMD8" rel="noopener" target="_blank">Voice Coil Actuator Control 4 ↗</a></div></div>
+</div>
+</div>
+
+<div aria-labelledby="modal-exosuit-title" aria-modal="true" class="modal-overlay" id="modal-exosuit" onclick="closeModalOnBackdrop(event, 'modal-exosuit')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-exosuit')">×</button>
+<div class="modal-header">
+
+<h2 id="modal-exosuit-title">Hobby ANKLE/HIP EXOSUIT</h2>
+
+</div>
+<div class="modal-body"><section class="pair"><a href="images/9-1.webp" rel="noopener" target="_blank" title="Enlarge Variable Stiffness Ankle Exoskeleton"><img alt="Variable Stiffness Ankle Exoskeleton" loading="lazy" src="images/9-1.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Variable Stiffness Ankle Exoskeleton</h3><p>I adapted the hip exosuit by moving the cable attachment from the thigh to the ankle. To explore variable stiffness with carbon fiber struts, I placed one pressure switch under the heel and another under the ball of the foot. When both closed during midstance, the motor acted like a stiff spring. At other times, I used feedforward torque to keep the cable taut.</p></div></section><section class="pair"><a href="images/9-0.webp" rel="noopener" target="_blank" title="Enlarge Soft Hip Exosuit"><img alt="Soft Hip Exosuit" loading="lazy" src="images/9-0.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Soft Hip Exosuit</h3><p>I wanted to see how much hip assistance I could provide with a single encoder on the motor. I used its signal to coordinate the cable pull with hip flexion. The motor drove the cable directly, with no intermediate transmission, and delivered up to 70 N of assistance. I was still evaluating how reliably the controller followed the wearer’s movement.</p></div></section><h3 class="resources">Related links</h3><a class="read" href="https://mjbots.com/products/moteus-r4-8-developer-kit" rel="noopener" target="_blank">Motor and controller ↗</a><div class="detail-section videos"><h3>Video demonstrations</h3><a class="read" href="https://www.youtube.com/watch?v=JRjdpX6BVoM" rel="noopener" target="_blank">Soft Hip ExoSuit Prototype Part 1 ↗</a><a class="read" href="https://www.youtube.com/watch?v=QaD4RY578rs" rel="noopener" target="_blank">Soft Ankle Exosuit (Part 2) ↗</a></div></div>
+</div>
+</div>
+
+<div aria-labelledby="modal-gait-title" aria-modal="true" class="modal-overlay" id="modal-gait" onclick="closeModalOnBackdrop(event, 'modal-gait')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-gait')">×</button>
+<div class="modal-header">
+
+<h2 id="modal-gait-title">MS Robot Dynamics Class GAIT TRIALS</h2>
+
+</div>
+<div class="modal-body"><section class="pair"><a href="images/7-0.webp" rel="noopener" target="_blank" title="Enlarge IMU Mounting Bracket"><img alt="IMU Mounting Bracket" loading="lazy" src="images/7-0.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>IMU Mounting Bracket</h3><p>I wanted one bracket design to fit different thigh and shank profiles. I modeled a curved inner surface in SolidWorks, placed the IMU on the outer face and added a slot for a Velcro strap. I then 3D-printed the brackets for the walking trials.</p></div></section><section class="pair"><a href="images/7-1.webp" rel="noopener" target="_blank" title="Enlarge Gait Trials"><img alt="Gait Trials" loading="lazy" src="images/7-1.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Gait Trials</h3><p>We fitted the participant with seven IMUs and 20 Vicon markers. I processed the motion capture and inertial data in Excel and Python, then used the measurements to simulate human walking. We used Vicon Nexus for motion capture.</p></div></section></div>
+</div>
+</div>
+
+<div aria-labelledby="modal-balance-title" aria-modal="true" class="modal-overlay" id="modal-balance" onclick="closeModalOnBackdrop(event, 'modal-balance')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-balance')">×</button>
+<div class="modal-header">
+
+<h2 id="modal-balance-title">Personal Education SELF BALANCING ROBOT</h2>
+
+</div>
+<div class="modal-body"><section class="pair"><a href="images/11-0.jpg" rel="noopener" target="_blank" title="Enlarge Self Balancing Robot"><img alt="Self Balancing Robot" loading="lazy" src="images/11-0.jpg"/><span aria-hidden="true">↗</span></a>
+<div><h3>Self Balancing Robot</h3><p>I built this two-wheeled robot to learn how to use IMU feedback in a control loop. At the stage shown here, I was tuning the PID gains for position control using the IMU measurements.</p></div></section><div class="detail-section videos"><h3>Video demonstrations</h3><a class="read" href="https://www.youtube.com/watch?v=115fk_UMsfo" rel="noopener" target="_blank">Self Balancing Robot ↗</a></div></div>
+</div>
+</div>
+
+<div aria-labelledby="modal-pid-title" aria-modal="true" class="modal-overlay" id="modal-pid" onclick="closeModalOnBackdrop(event, 'modal-pid')" role="dialog">
+<div class="modal-window">
+<button aria-label="Close project" class="modal-close" onclick="closeModal('modal-pid')">×</button>
+<div class="modal-header">
+
+<h2 id="modal-pid-title">Personal Education PID CONTROL</h2>
+
+</div>
+<div class="modal-body"><section class="pair"><a href="images/10-0.webp" rel="noopener" target="_blank" title="Enlarge Motor and Wheel Assembly"><img alt="Motor and Wheel Assembly" loading="lazy" src="images/10-0.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Motor and Wheel Assembly</h3><p>I built this wheeled platform to learn PID control on hardware I could experiment with myself.</p></div></section><section class="pair"><a href="images/10-1.webp" rel="noopener" target="_blank" title="Enlarge Controller Wiring"><img alt="Controller Wiring" loading="lazy" src="images/10-1.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Controller Wiring</h3><p>Once I had the drive electronics connected, I started with position control. I planned to try velocity control and force control next.</p></div></section><section class="pair"><a href="images/10-2.webp" rel="noopener" target="_blank" title="Enlarge Position Control Test Setup"><img alt="Position Control Test Setup" loading="lazy" src="images/10-2.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Position Control Test Setup</h3><p>My focus at this stage was tuning the proportional, integral and derivative gains for position control.</p></div></section><section class="pair"><a href="images/10-3.webp" rel="noopener" target="_blank" title="Enlarge Chassis and Electronics"><img alt="Chassis and Electronics" loading="lazy" src="images/10-3.webp"/><span aria-hidden="true">↗</span></a>
+<div><h3>Chassis and Electronics</h3><p>My longer-term goal was to see if I could get the assembled robot to do a wheelie.</p></div></section><div class="detail-section videos"><h3>Video demonstrations</h3><a class="read" href="https://www.youtube.com/watch?v=7ZGa2E2MaDI" rel="noopener" target="_blank">PID Control ↗</a></div></div>
+</div>
+</div>
+
+<script>
+let opener;
+function openModal(id) {
+  opener = document.querySelector('[aria-controls="'+id+'"]') || document.activeElement;
+  const modal = document.getElementById(id);
+  modal.classList.add('active');
+  document.body.style.overflow = 'hidden';
+  modal.querySelector('.modal-window').scrollTop = 0;
+  modal.querySelector('button').focus();
+}
+function closeModal(id) {
+  document.getElementById(id).classList.remove('active');
+  document.body.style.overflow = '';
+  if(opener) opener.focus({preventScroll:true});
+}
+function closeModalOnBackdrop(event,id) {
+  if(event.target.id===id) closeModal(id);
+}
+document.addEventListener('keydown',e=>{
+  const dialog=document.querySelector('.modal-overlay.active');
+  if(!dialog) return;
+  if(e.key==='Escape') closeModal(dialog.id);
+  if(e.key==='Tab'){
+    const items=dialog.querySelectorAll('button,a[href]');
+    const first=items[0],last=items[items.length-1];
+    if(e.shiftKey && document.activeElement===first){e.preventDefault();last.focus()}
+    else if(!e.shiftKey && document.activeElement===last){e.preventDefault();first.focus()}
+  }
+});
+</script>
 </body>
 </html>
